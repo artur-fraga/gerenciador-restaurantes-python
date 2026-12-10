@@ -1,9 +1,6 @@
 import os
 
-restaurantes = [{"nome":"Kaza", "categoria":"Japonês", "ativo":False},
-                {"nome":"BocaSanta", "categoria":"Pizzaria", "ativo":True},
-                {"nome":"Helena Burguer", "categoria":"Hamburgueria", "ativo":False}
-]
+restaurantes = []
 
 def main():
     os.system("cls")
