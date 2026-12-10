@@ -1,0 +1,8 @@
+- Descrição: aplicação de terminal para gerenciamento de restaurantes desenvolvida em Python.
+- Exercício prático do curso de Python da Alura.
+- Conceitos praticados:
+  - Funções e modularização;
+  - Listas;
+  - Estruturas condicionais e repetição;
+  - Tratamento de exceções;
+  - Entrada e saída de dados.
